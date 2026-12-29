@@ -8,11 +8,12 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Goal
 
-- 01 Design System is done. The next feature spec is not yet defined.
+- 02 Editor is done. The next feature spec is not yet defined.
 
 ## Completed
 
 - 01 Design System: shadcn/ui (Button, Card, Dialog, Input, Tabs, Textarea, ScrollArea), `lucide-react`, `lib/utils.ts` `cn()`, dark theme tokens in `app/globals.css`.
+- 02 Editor: `components/editor/` has `EditorNavbar`, `ProjectSidebar` and the `EditorDialog` pattern. Not yet mounted on any route; New Project has no action yet.
 
 ## In Progress
 
