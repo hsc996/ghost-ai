@@ -13,7 +13,7 @@ Update this file whenever the current phase, active feature, or implementation s
 ## Completed
 
 - 01 Design System: shadcn/ui (Button, Card, Dialog, Input, Tabs, Textarea, ScrollArea), `lucide-react`, `lib/utils.ts` `cn()`, dark theme tokens in `app/globals.css`.
-- 02 Editor: `components/editor/` has `EditorNavbar`, `ProjectSidebar` and the `EditorDialog` pattern. Not yet mounted on any route; New Project has no action yet.
+- 02 Editor: `EditorNavbar` and `ProjectSidebar` are mounted on `/editor` via `EditorShell`. The `EditorDialog` pattern is available for future use. New Project has no action yet.
 
 ## In Progress
 
